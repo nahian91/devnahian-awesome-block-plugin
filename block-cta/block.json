@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "name": "ab/cta",
+  "title": "CTA Block",
+  "category": "awesome-blocks",
+  "icon": "megaphone",
+  "description": "A simple Call to Action block",
+  "supports": { "html": false },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}

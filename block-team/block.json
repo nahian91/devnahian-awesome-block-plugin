@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "name": "ab/team",
+  "title": "Team Block",
+  "category": "awesome-blocks",
+  "icon": "groups",
+  "description": "Show your team members",
+  "supports": { "html": false },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}
